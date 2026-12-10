@@ -22,3 +22,9 @@ theme:
 
 nav:
   - Home: index.md
+  - Architecture: architecture.md
+  - Tools:
+      - Developer & Coding: tools/coding.md
+      - PDF & Document: tools/pdf.md
+      - Text & Content: tools/text.md
+      - Security & Cryptography: tools/security.md
