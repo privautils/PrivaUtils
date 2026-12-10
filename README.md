@@ -10,6 +10,7 @@
 PrivaUtils is an open suite of 18 single-purpose utilities engineered for developers, security professionals, and content creators. Every operation (JSON parsing, PDF page manipulation, cryptographic hashing, and regular expression evaluation) runs entirely on your local machine using dedicated Web Workers, WebAssembly, and native WebCrypto APIs. No files, text payloads, JWT tokens, or strings are ever transmitted to an external server.
 
 [https://privautils.readthedocs.io/en/latest/](https://privautils.readthedocs.io/en/latest/)
+[https://privautils.github.io/](https://privautils.github.io/)
 
 ---
 
