@@ -1,0 +1,24 @@
+site_name: PrivaUtils Documentation
+site_description: Official documentation for PrivaUtils — free, privacy-first, client-side online utility tools.
+site_url: !ENV READTHEDOCS_CANONICAL_URL
+repo_url: https://github.com/privautils/PrivaUtils
+repo_name: privautils/PrivaUtils
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
